@@ -1,6 +1,6 @@
 > BU METIN HENÜZ TASLAK AŞAMASINDA 
 
-# Linkfloyd2
+# Nedir?
 
 Linkfloyd insanlar yerine konuları takip edebildiğimiz, bir sosyal imleme ve paylaşım servisidir.
 
