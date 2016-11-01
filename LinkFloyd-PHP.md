@@ -13,7 +13,11 @@ Bu bölümde projenin yetişkin hale geldiğinde sahip olacağı birimleri ve bu
 Sistemi kullanan kişidir. Bir gösterim adına ve URL dostu bir takoza sahiptir. Bu kişi şunları yapabilir:
 
  * Konulara abone olabilir.
- * Siteye gönderilmiş bütün gönderileri, abone olduğu konulara gönderilmiş gönderileri, bir konudaki gönderileri ve kendi için bir listeye kaydettiği gönderileri listeleyebilir.
+ * Şu gönderileri listeleyebilir:
+   * Abone olduğu konulara gönderilmiş gönderileri.
+   * Bir konudaki gönderileri.
+   * Kendi özel listelerine kaydettiği gönderileri.
+   * Kendine ya da bir kullanıcıya ait gönderileri.
  * Gönderi oluşturabilir, kendi gönderilerini silebilir ya da düzenleyebilir.
  * Gönderilere yorum ekleyebilir, kendi yorumlarını düzenleyebilir ve silebilir.
  * Bir gönderinin görünürlüğünü arttırmak için onu önemli olarak işaretleyebilir ya da bu işareti kaldırabilir.
