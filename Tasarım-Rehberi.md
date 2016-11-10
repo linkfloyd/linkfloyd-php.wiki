@@ -20,5 +20,5 @@ Boşluklar:
 Tam ve yarım olarak isimlendirdiğim iki boşluk tipi tespit ettim. 
 
  * big: 20px 
- * norm: 15px
+ * normal: 15px
  * half: 10px
