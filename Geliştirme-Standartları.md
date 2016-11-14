@@ -4,8 +4,9 @@ Symfony'ye ait geliştirme [standartları](http://symfony.com/doc/current/contri
 
 ##HTML & LESS
 
-Girintilemelerde 2 boşluk karakteri kullanılmalı.
+* HTML için [W3C'nin belirlediği standartlar](http://www.w3schools.com/html/html5_syntax.asp).
 
 ##JAVASCRIPT
 
+* [AirBNB'nin hazırladığı yazım standartları](https://github.com/airbnb/javascript)
 
