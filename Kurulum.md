@@ -6,7 +6,7 @@
 
     sudo add-apt-repository ppa:ondrej/php
     sudo apt-get update
-    sudo apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core
+    sudo apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl
 
 **Composer kurulumu yap**
 
