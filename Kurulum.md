@@ -1,14 +1,25 @@
+**Sistemi Güncelle**
+
+    sudo apt-get update --fix-missing
+
 **PHP >= 7.0 yükle**
 
-    apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo # and other things that i dont know yet
+    sudo add-apt-repository ppa:ondrej/php
+    sudo apt-get update
+    sudo apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo 
+
+**Composer kurulumu yap**
+
+    php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+    php -r "if (hash_file('SHA384', 'composer-setup.php') === 'aa96f26c2b67226a324c27919f1eb05f21c248b987e6195cad9690d5c1ff713d53020a02ac8c217dbf90a7eacc9d141d') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+    php composer-setup.php
+    php -r "unlink('composer-setup.php');"
     
 **Bağımlılıkların sağlandığından emin ol**
 
-    php bin/symfony_requirements     
+    cd [projedizini]
+    php bin/symfony_requirements
     
-**Composer kurulumu yap**
-
-    https://getcomposer.org/download/
     
 **Symfony bağımlılıklarını kur**
 
