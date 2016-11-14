@@ -1,10 +1,10 @@
-## Installation
+## Kurulum
 
-* Install PHP >= 7.0
+**PHP >= 7.0 Yükleyin**
 
     apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo # and other things that i dont know yet
     
-* Check requirements satisfied
+**Bağımlılıkların Sağlandığından Emin Olun**
 
     php bin/symfony_requirements     
     
