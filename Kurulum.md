@@ -1,5 +1,3 @@
-## Kurulum
-
 **PHP >= 7.0 yükle**
 
     apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo # and other things that i dont know yet
