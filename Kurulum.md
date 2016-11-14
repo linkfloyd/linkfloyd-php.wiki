@@ -24,29 +24,21 @@
 
     php bin/console doctrine:fixtures:load
         
-## DB Pattern
+**Önyüz bağımlılıklarını derle**
 
-    http://www.dbpatterns.com/documents/581c95781514b404853d8c6c/
-
-## Frontend JS-CSS Dependencis
-
-I'm currenty using Laravel's [Elixir](https://laravel.com/docs/5.3/elixir) for combine scripts and stylesheets.
-
-Elixir is really easy to use and understand. But since i'm not FE developer,
-i'm open for your suggestions.
-
-To compile scripts, simple run these commands:
+Şu anda stil dosyaları ve scriptlerin derlenmesi için [Elixir](https://laravel.com/docs/5.3/elixir) kullanılmakta.
 
     npm install -g bower gulp
-
-    npm install # install package.json dependencies
-    
-    bower install # installs bower.json dependencies
-    
-    gulp #runs elixir for one time
-    
-    gulp watch #watches your js/css file changes as sync
+    npm install
+    bower install
+    gulp
+    gulp watch
 
 ## Code-Style
 
 We are following smyfony code style guide. You can use php-cs-fixer --level=symfony by default
+
+## DB Pattern
+
+    http://www.dbpatterns.com/documents/581c95781514b404853d8c6c/
+
