@@ -1,31 +1,30 @@
 ## Kurulum
 
-**PHP >= 7.0 Yükleyin**
+**PHP >= 7.0 yükle**
 
     apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo # and other things that i dont know yet
     
-**Bağımlılıkların Sağlandığından Emin Olun**
+**Bağımlılıkların sağlandığından emin ol**
 
     php bin/symfony_requirements     
     
-* Download composer
+**Composer kurulumu yap**
 
     https://getcomposer.org/download/
     
-* Install Symfony dependencies    
+**Symfony bağımlılıklarını kur**
 
     composer install
 
-* To Run migrations
-
+**Veritabanı göçlerini çalıştır**
 
     php bin/console doctrine:migrations:migrate
     
-* Load sample data
+**Örnek veriyi yükle**
 
     php bin/console doctrine:fixtures:load
         
-### DB Pattern
+## DB Pattern
 
     http://www.dbpatterns.com/documents/581c95781514b404853d8c6c/
 
