@@ -19,6 +19,8 @@
 **Bağımlılıkların sağlandığından emin ol**
 
     cd [projedizini]
+    sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
+    composer config --global process-timeout 2000 
     composer install
     php bin/symfony_requirements
     
