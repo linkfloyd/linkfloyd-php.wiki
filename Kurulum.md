@@ -4,7 +4,8 @@
 
 **PHP >= 7.0 yükle**
 
-    sudo add-apt-repository ppa:ondrej/php
+    sudo apt-get install python-software-properties -y
+    sudo add-apt-repository ppa:ondrej/php -y
     sudo apt-get update
     sudo apt-get install php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl
 
@@ -21,10 +22,6 @@
     composer install
     php bin/symfony_requirements
     
-**Symfony bağımlılıklarını kur**
-
-    composer install
-
 **Veritabanı göçlerini çalıştır**
 
     php bin/console doctrine:migrations:migrate
