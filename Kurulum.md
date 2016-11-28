@@ -1,8 +1,10 @@
 1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın
 
-    export LC_CTYPE=en_US.UTF-8
-    export LC_ALL=en_US.UTF-8
-    sudo apt-get update --fix-missing
+```
+export LC_CTYPE=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+sudo apt-get update --fix-missing
+```
 
 2. Gerekli Sistem Paketlerini Yükleyin
 
