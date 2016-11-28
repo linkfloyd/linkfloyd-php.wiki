@@ -1,4 +1,4 @@
-1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın
+ 1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın
 
 ```
 export LC_CTYPE=en_US.UTF-8
@@ -7,7 +7,7 @@ sudo apt-get update --fix-missing
 sudo apt-get autoremove
 ```
 
-2. Gerekli Sistem Paketlerini Yükleyin
+ 2. Gerekli Sistem Paketlerini Yükleyin
 
 MySql pakedi kurulumu sırasında şifre sorduğunda sadece enter tuşuna basarak geçin.
 
