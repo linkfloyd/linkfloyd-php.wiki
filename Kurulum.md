@@ -1,4 +1,4 @@
- 1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın
+**1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın**
 
 ```
 export LC_CTYPE=en_US.UTF-8
