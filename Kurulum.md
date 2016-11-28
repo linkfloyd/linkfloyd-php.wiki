@@ -8,47 +8,59 @@ sudo apt-get update --fix-missing
 
 2. Gerekli Sistem Paketlerini Yükleyin
 
-    sudo apt-get install python-software-properties -y
-    sudo add-apt-repository ppa:ondrej/php -y
-    sudo apt-get update --fix-missing
-    sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql
+```
+sudo apt-get install python-software-properties -y
+sudo add-apt-repository ppa:ondrej/php -y
+sudo apt-get update --fix-missing
+sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql
+```
 
 3. NodeJS ve NPM Kurulumu Yapın
 
-    curl -sL https://deb.nodesource.com/setup_6.x|sudo sh nodesource_setup.sh
-    sudo apt install nodejs
+```
+curl -sL https://deb.nodesource.com/setup_6.x|sudo sh nodesource_setup.sh
+sudo apt install nodejs
+```
 
+4. Composer kurulumu 
 
-4. Composer kurulumu yapın
-
-    php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-    php -r "if (hash_file('SHA384', 'composer-setup.php') === 'aa96f26c2b67226a324c27919f1eb05f21c248b987e6195cad9690d5c1ff713d53020a02ac8c217dbf90a7eacc9d141d') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-    sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
-    php -r "unlink('composer-setup.php');"
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('SHA384', 'composer-setup.php') === 'aa96f26c2b67226a324c27919f1eb05f21c248b987e6195cad9690d5c1ff713d53020a02ac8c217dbf90a7eacc9d141d') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
+php -r "unlink('composer-setup.php');"
+```
     
-5. Bağımlılıkların sağlandığından emin olun
+5. Bağımlılıkların sağlandığından emin 
 
-    cd [projedizini]
-    sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
-    composer config --global process-timeout 2000 
-    composer install
-    php bin/symfony_requirements
+```
+cd [projedizini]
+sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
+composer config --global process-timeout 2000 
+composer install
+php bin/symfony_requirements
+```
    
-6. Veritabanı göçlerini çalıştırın
+6. Veritabanı göçlerini 
 
-    php bin/console doctrine:migrations:migrate
-    
+```
+php bin/console doctrine:migrations:migrate
+``` 
+
 7. Örnek veriyi yükleyin
 
-    php bin/console doctrine:fixtures:load
+```
+php bin/console doctrine:fixtures:load
+```
         
 8. Önyüz bağımlılıklarını derleyin
 
 Şu anda stil dosyaları ve scriptlerin derlenmesi için [Elixir](https://laravel.com/docs/5.3/elixir) kullanılmakta.
 
-    sudo npm install -g bower gulp
-    npm install
-    bower install
-    gulp
-    gulp watch
-
+```
+sudo npm install -g bower gulp
+npm install
+bower install
+gulp
+gulp watch
+```
