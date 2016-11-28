@@ -12,7 +12,7 @@ sudo apt-get update --fix-missing
 sudo apt-get install python-software-properties -y
 sudo add-apt-repository ppa:ondrej/php -y
 sudo apt-get update --fix-missing
-sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql
+sudo apt-get install -y mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql 
 ```
 
 3. NodeJS ve NPM Kurulumu Yapın
