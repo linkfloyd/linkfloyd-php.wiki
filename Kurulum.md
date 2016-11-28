@@ -7,7 +7,11 @@
     sudo apt-get install python-software-properties -y
     sudo add-apt-repository ppa:ondrej/php -y
     sudo apt-get update
-    sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql 
+    sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql
+
+**NodeJS ve NPM Yükle**
+
+    curl https://gist.githubusercontent.com/nicoayala/5425809/raw/085e2d3551210274895bf9997d677df7963ec265/node-and-npm-in-30s.sh|sh
 
 **Composer kurulumu yap**
 
