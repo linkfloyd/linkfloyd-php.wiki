@@ -11,7 +11,9 @@
 
 **NodeJS ve NPM Yükle**
 
-    curl https://gist.githubusercontent.com/nicoayala/5425809/raw/085e2d3551210274895bf9997d677df7963ec265/node-and-npm-in-30s.sh|sh
+    curl -sL https://deb.nodesource.com/setup_6.x|sudo sh nodesource_setup.sh
+    sudo apt install nodejs
+
 
 **Composer kurulumu yap**
 
