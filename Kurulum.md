@@ -9,6 +9,8 @@ sudo apt-get autoremove
 
 2. Gerekli Sistem Paketlerini Yükleyin
 
+MySql pakedi kurulumu sırasında şifre sorduğunda sadece enter tuşuna basarak geçin.
+
 ```
 sudo apt-get install python-software-properties -y
 sudo add-apt-repository ppa:ondrej/php -y
@@ -31,37 +33,42 @@ php -r "if (hash_file('SHA384', 'composer-setup.php') === 'aa96f26c2b67226a324c2
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 php -r "unlink('composer-setup.php');"
 ```
-    
-5. Bağımlılıkların sağlandığından emin 
+
+5. Veritabanını oluşturun
 
 ```
-cd [projedizini]
+$ mysql -uroot
+# create database symfony;
+```
+
+6. Composer bağımlılıklarının kurulumunu yapın
+
+```
 sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
+cd [projedizini]
 composer config --global process-timeout 2000 
 composer install
 php bin/symfony_requirements
 ```
    
-6. Veritabanı göçlerini 
+7. Veritabanı göçlerini çalıştırın
 
 ```
 php bin/console doctrine:migrations:migrate
 ``` 
 
-7. Örnek veriyi yükleyin
+8. Örnek veriyi yükleyin
 
 ```
 php bin/console doctrine:fixtures:load
 ```
         
-8. Önyüz bağımlılıklarını derleyin
+9. Önyüz bağımlılıklarını derleyin
 
 Şu anda stil dosyaları ve scriptlerin derlenmesi için [Elixir](https://laravel.com/docs/5.3/elixir) kullanılmakta.
 
 ```
-sudo npm install -g bower gulp
-npm install
-bower install
+sudo npm install -g bower gulp && npm install && bower install
 gulp
 gulp watch
 ```
