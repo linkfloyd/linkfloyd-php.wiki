@@ -1,58 +1,52 @@
-**Sistemi Güncelle**
+1. Sistemi Güncelleyin ve Dil Ayarlarını Yapın
 
+    export LC_CTYPE=en_US.UTF-8
+    export LC_ALL=en_US.UTF-8
     sudo apt-get update --fix-missing
 
-**PHP >= 7.0 yükle**
+2. Gerekli Sistem Paketlerini Yükleyin
 
     sudo apt-get install python-software-properties -y
     sudo add-apt-repository ppa:ondrej/php -y
-    sudo apt-get update
+    sudo apt-get update --fix-missing
     sudo apt-get install mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql
 
-**NodeJS ve NPM Yükle**
+3. NodeJS ve NPM Kurulumu Yapın
 
     curl -sL https://deb.nodesource.com/setup_6.x|sudo sh nodesource_setup.sh
     sudo apt install nodejs
 
 
-**Composer kurulumu yap**
+4. Composer kurulumu yapın
 
     php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
     php -r "if (hash_file('SHA384', 'composer-setup.php') === 'aa96f26c2b67226a324c27919f1eb05f21c248b987e6195cad9690d5c1ff713d53020a02ac8c217dbf90a7eacc9d141d') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
     sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
     php -r "unlink('composer-setup.php');"
     
-**Bağımlılıkların sağlandığından emin ol**
+5. Bağımlılıkların sağlandığından emin olun
 
     cd [projedizini]
     sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
     composer config --global process-timeout 2000 
     composer install
     php bin/symfony_requirements
-    
-**Veritabanı göçlerini çalıştır**
+   
+6. Veritabanı göçlerini çalıştırın
 
     php bin/console doctrine:migrations:migrate
     
-**Örnek veriyi yükle**
+7. Örnek veriyi yükleyin
 
     php bin/console doctrine:fixtures:load
         
-**Önyüz bağımlılıklarını derle**
+8. Önyüz bağımlılıklarını derleyin
 
 Şu anda stil dosyaları ve scriptlerin derlenmesi için [Elixir](https://laravel.com/docs/5.3/elixir) kullanılmakta.
 
-    npm install -g bower gulp
+    sudo npm install -g bower gulp
     npm install
     bower install
     gulp
     gulp watch
-
-## Code-Style
-
-We are following smyfony code style guide. You can use php-cs-fixer --level=symfony by default
-
-## DB Pattern
-
-    http://www.dbpatterns.com/documents/581c95781514b404853d8c6c/
 
