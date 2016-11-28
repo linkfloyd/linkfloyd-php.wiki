@@ -4,6 +4,7 @@
 export LC_CTYPE=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 sudo apt-get update --fix-missing
+sudo apt-get autoremove
 ```
 
 2. Gerekli Sistem Paketlerini Yükleyin
@@ -11,14 +12,14 @@ sudo apt-get update --fix-missing
 ```
 sudo apt-get install python-software-properties -y
 sudo add-apt-repository ppa:ondrej/php -y
-sudo apt-get update --fix-missing
+sudo apt-get update
 sudo apt-get install -y mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql 
 ```
 
 3. NodeJS ve NPM Kurulumu Yapın
 
 ```
-curl -sL https://deb.nodesource.com/setup_6.x|sudo sh nodesource_setup.sh
+curl -sL https://deb.nodesource.com/setup_6.x|sudo sh
 sudo apt install nodejs
 ```
 
