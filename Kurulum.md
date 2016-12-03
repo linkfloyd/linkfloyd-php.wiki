@@ -25,7 +25,7 @@ curl -sL https://deb.nodesource.com/setup_6.x|sudo sh
 sudo apt install nodejs
 ```
 
-**4. Composer kurulumunu yapın **
+**4. Composer kurulumunu yapın**
 
 ```
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
