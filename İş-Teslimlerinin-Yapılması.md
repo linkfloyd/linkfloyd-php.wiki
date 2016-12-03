@@ -1,0 +1,3 @@
+ 1. Yapılacak iş, Github'daki işler kısmına yazılır, bunu herhangi bir kişi yapabilir. İşi yazan kişi iş tanımını ve etiketlemeyi yapar ancak hangi geliştiriciye atanacağı ve hangi kilometre taşında olacağı kısmına karışmaz.
+ 2. Proje yöneticisi işi, gerekli kilometre taşına taşır. O sırada üzerine çok fazla yük olmayan ve iş için uygun olan geliştiriciye atar. Hangi işler öncelikli olarak halledilmesi gerekiyorsa onları proje tahtasındaki "Öncelikli" sütununa alır.
+ 3. Geliştiriciler proje tahtasındaki "Öncelikli" sütunundaki bir işi alır, ve "Yapımda" sütununa çekerler. Eğer gerekliyse işi kendilerine atarlar. Böylelikle diğer takımdaki diğer kişiler hangi işin yapımda olduğunu ve kim tarafından yapıldığı bilgisine sahip olurlar.
