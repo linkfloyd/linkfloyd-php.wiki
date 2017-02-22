@@ -9,23 +9,17 @@ sudo apt-get autoremove
 
 **2. Gerekli Sistem Paketlerini Yükleyin**
 
-MySql pakedi kurulumu sırasında şifre sorduğunda sadece enter tuşuna basarak geçin.
+MySql paketi kurulumu sırasında şifre sorduğunda sadece enter tuşuna basarak geçin.
 
 ```
 sudo apt-get install python-software-properties -y
 sudo add-apt-repository ppa:ondrej/php -y
 sudo apt-get update
 sudo apt-get install -y mysql-server php7.0 php7.0-mbstring php7.0-mcrypt php7.0-pdo php-xml git-core php7.0-curl php7.0-mysql 
+sudo apt-get install redis-server
 ```
 
-**3. NodeJS ve NPM Kurulumu Yapın**
-
-```
-curl -sL https://deb.nodesource.com/setup_6.x|sudo sh
-sudo apt install nodejs
-```
-
-**4. Composer kurulumunu yapın**
+**3. Composer kurulumunu yapın**
 
 ```
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
@@ -34,14 +28,14 @@ sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 php -r "unlink('composer-setup.php');"
 ```
 
-**5. Veritabanını oluşturun**
+**4. Veritabanını oluşturun**
 
 ```
 $ mysql -uroot
 # create database symfony;
 ```
 
-**6. Composer bağımlılıklarının kurulumunu yapın**
+**5. Composer bağımlılıklarının kurulumunu yapın**
 
 ```
 sudo chown -R vagrant: /home/vagrant/.composer  # Sadece Vagrant kullanıyorsanız
@@ -51,24 +45,14 @@ composer install
 php bin/symfony_requirements
 ```
    
-**7. Veritabanı göçlerini çalıştırın**
+**6. Veritabanı göçlerini çalıştırın**
 
 ```
 php bin/console doctrine:migrations:migrate
 ``` 
 
-**8. Örnek veriyi yükleyin**
+**7. Örnek veriyi yükleyin**
 
 ```
 php bin/console doctrine:fixtures:load
-```
-        
-**9. Önyüz bağımlılıklarını derleyin**
-
-Şu anda stil dosyaları ve scriptlerin derlenmesi için [Elixir](https://laravel.com/docs/5.3/elixir) kullanılmakta.
-
-```
-sudo npm install -g bower gulp && npm install && bower install
-gulp
-gulp watch
 ```
